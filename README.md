@@ -21,7 +21,7 @@ This repository is where the agent's packages are published. It holds no source 
 |---|---|
 | Image | `ghcr.io/q8s-kubernetes/agent` |
 | Helm chart | `oci://ghcr.io/q8s-kubernetes/charts/q8s-agent` |
-| Current version | `0.5.1` |
+| Current version | `0.5.2` |
 | Namespace | `q8s` |
 
 Both are public: no registry login and no image pull Secret are needed.
